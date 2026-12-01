@@ -1,0 +1,305 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+/* CSS Profil Program Studi */
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f0ff, #e8f2ff, #fff0f7);
+    color: #252044;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: linear-gradient(100deg, #5b35c5, #8257e5);
+    box-shadow: 0 5px 20px #5636a933;
+}
+
+.brand {
+    color: white;
+    font-size: 23px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 12px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 9px 16px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    background: #ffffff30;
+}
+
+/* AREA KONTEN */
+.container {
+    width: 86%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+/* BERANDA */
+.hero {
+    position: relative;
+    overflow: hidden;
+    margin-top: 25px;
+    padding: 70px 55px;
+    border-radius: 28px;
+    color: white;
+    background: linear-gradient(120deg, #5835bc, #8758e8 60%, #bd72e8);
+    box-shadow: 0 15px 35px #6843bb30;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    right: -65px;
+    top: -75px;
+    border: 35px solid #ffffff18;
+    border-radius: 50%;
+}
+
+.hero h1 {
+    max-width: 750px;
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #f3eaff;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 30px;
+    background: #ffffff25;
+    border: 1px solid #ffffff55;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.btn {
+    padding: 14px 23px;
+    border: none;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #623ac8;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #28145a25;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #f0e8ff;
+    transform: translateY(-3px);
+}
+
+/* BAGIAN INFORMASI */
+.section {
+    padding: 35px 0;
+}
+
+.section h2 {
+    font-size: 29px;
+    margin-bottom: 24px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.info-card {
+    position: relative;
+    padding: 28px;
+    border-radius: 20px;
+    background: #ffffff;
+    border: 1px solid #e9ddff;
+    box-shadow: 0 8px 25px #51358d10;
+    transition: 0.25s;
+}
+
+.info-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px #51358d20;
+    border-color: #bca4ff;
+}
+
+.info-card h3 {
+    color: #693dcc;
+    font-size: 20px;
+    margin: 0 0 12px;
+}
+
+.info-card p {
+    color: #66627c;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* HALAMAN TENTANG */
+.page-heading {
+    margin-top: 35px;
+    padding: 45px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #ffffff, #eee7ff);
+    border: 1px solid #e5d8ff;
+    box-shadow: 0 10px 30px #51358d0d;
+}
+
+.page-heading .tag {
+    background: #e8ddff;
+    color: #693dcc;
+    border: none;
+}
+
+.page-heading h1 {
+    font-size: clamp(30px, 4vw, 42px);
+    color: #5030a6;
+    margin: 18px 0 12px;
+}
+
+.page-heading p {
+    color: #66627c;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 45px;
+    padding: 30px 15px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(100deg, #39216f, #6040a3);
+    font-size: 14px;
+}
+
+.footer p {
+    margin: 5px;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 700px) {
+    .navbar {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 4px;
+    }
+
+    .nav-links a {
+        padding: 8px 10px;
+    }
+
+    .container {
+        width: 90%;
+        margin-top: 20px;
+    }
+
+    .hero {
+        padding: 40px 25px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-heading {
+        padding: 30px 24px;
+    }
+}
+body {
+    background: #f3e8ff !important;
+}
+
+.navbar {
+    background: #6c4ce5 !important;
+}
+
+.brand,
+.nav-links a {
+    color: white !important;
+}
+.info-card {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(80, 50, 150, 0.2);
+}
+
+.info-card.active {
+    background: #e9ddff;
+    transform: scale(1.03);
+}
+
+.info-card {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(80, 50, 150, 0.2);
+}
+
+.info-card.active {
+    background: #e9ddff;
+    border: 2px solid #7c3aed;
+    transform: scale(1.02);
+}
+
+.btn {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn.active {
+    background: #4c1d95;
+    color: white;
+}
